@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="delegaty/z1.csproj" />
+  <Project Path="z2/z2.csproj" />
+  <Project Path="z3/z3.csproj" />
+  <Project Path="z4/z4.csproj" />
+</Solution>
